@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #fbf7f0;
+  color: #2b2d42;
+  padding: 2rem 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+.box {
+  width: 100%;
+  max-width: 640px;
+  background: #ffffff;
+  border: 2px solid #e6dfd3;
+  border-radius: 18px;
+  padding: 1.5rem;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+h1 {
+  font-size: 1.55rem;
+  color: #3d405b;
+}
+
+.intro {
+  margin-top: 0.4rem;
+  margin-bottom: 1.2rem;
+  font-size: 0.92rem;
+  color: #6c757d;
+}
+
+.reset-btn {
+  background: #f4f1de;
+  color: #3d405b;
+  border: 1.5px solid #d8d2c2;
+  border-radius: 10px;
+  padding: 0.45rem 0.9rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.reset-btn:hover {
+  background: #e9e4c9;
+}
+
+.btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1.25rem;
+}
+
+.k-btn {
+  background: #e0fbfc;
+  color: #1d3557;
+  border: 1.5px solid #98c1d9;
+  border-radius: 12px;
+  padding: 0.6rem 0.9rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.k-btn:hover {
+  background: #caf0f8;
+}
+
+.output-card {
+  background: #fdf8ee;
+  border: 1.5px solid #efe3c8;
+  border-radius: 14px;
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.now-key {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.now-key span {
+  font-weight: bold;
+  color: #e07a5f;
+}
+
+.msg {
+  font-size: 0.92rem;
+  color: #3d405b;
+  margin-bottom: 0.5rem;
+}
+
+.score {
+  font-size: 0.9rem;
+  color: #2a9d8f;
+}
+
+.log-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.55rem 0.6rem;
+  border-bottom: 1px solid #eeeae2;
+}
+
+th {
+  color: #6c757d;
+}
